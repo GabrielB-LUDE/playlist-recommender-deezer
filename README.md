@@ -1,4 +1,11 @@
-# Playlist continuation
+# What plays next? Playlist continuation for Deezer
+
+**🏆 Winner – Deezer AI Hackathon (Data Challenge track), November 2026**
+
+Team **theodoraTEAM**: Faraz,Ponnie, Aiman, Gabriel, Ponnie.
+Recommends the next 50 tracks for 7,000 playlists by combining collaborative filtering, track metadata and neural ranking.
+Final private score: 0.206 (harmonic mean of NDCG@50 and Recall@50).
+
 
 Train and run a playlist recommender using local Parquet files. The project includes retrieval, ranking, and evaluation code.
 
